@@ -35,7 +35,7 @@ Requirements: Swift 6, macOS 14 or later, and Apple silicon (`arm64`). The
 pinned Noctweave dependency currently supplies `liboqs.xcframework` only for
 `macos-arm64`; Intel and universal builds are not supported. The default
 package dependency is the inspected public Noctweave revision
-`7f873747447ba7c7b11d57cb9ccde63e47f20fa9`. Start from a source checkout:
+`29a2164d2380e8ed4cc54d50009470f364b966f4`. Start from a source checkout:
 
 ```sh
 git clone https://github.com/luizwidmer/NoctBoard.git

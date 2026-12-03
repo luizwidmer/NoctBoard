@@ -7,8 +7,6 @@ import SwiftUI
 
 @main
 struct NoctBoardApp: App {
-    @StateObject private var support = AppSupportStore.shared
-
     @StateObject private var model: NoctBoardAuditConsoleModel
 
     init() {

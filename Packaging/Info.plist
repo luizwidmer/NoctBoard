@@ -28,12 +28,6 @@
 	<true/>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
-	<key>AppSupportTipProductIDs</key>
-	<array>
-		<string>org.noctboard.auditconsole.tip.small</string>
-		<string>org.noctboard.auditconsole.tip.medium</string>
-		<string>org.noctboard.auditconsole.tip.large</string>
-	</array>
 	<key>CFBundleIconFile</key>
 	<string>NoctBoard</string>
 	<key>LSApplicationCategoryType</key>

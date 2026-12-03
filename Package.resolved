@@ -1,12 +1,12 @@
 {
-  "originHash" : "f193c260e5251d78908f88993cd84f4282015c15cbc1d94e959efba10e830766",
+  "originHash" : "6163359ea239701d39e396880b9826ecaabecd950fb8416b62e3d71e9ad8f351",
   "pins" : [
     {
       "identity" : "noctweave",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/luizwidmer/Noctweave.git",
       "state" : {
-        "revision" : "7f873747447ba7c7b11d57cb9ccde63e47f20fa9"
+        "revision" : "29a2164d2380e8ed4cc54d50009470f364b966f4"
       }
     }
   ],

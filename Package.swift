@@ -15,7 +15,7 @@ if let localPath = ProcessInfo.processInfo.environment["NOCTWEAVE_PACKAGE_PATH"]
 } else {
     noctweaveDependency = .package(
         url: "https://github.com/luizwidmer/Noctweave.git",
-        revision: "7f873747447ba7c7b11d57cb9ccde63e47f20fa9"
+        revision: "29a2164d2380e8ed4cc54d50009470f364b966f4"
     )
     noctweavePackageIdentity = "Noctweave"
 }
