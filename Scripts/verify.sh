@@ -87,12 +87,18 @@ else
   verify_remote_noctweave_checkout
 fi
 
+echo "Building NoctBoard and running debug unit tests"
 swift build "${NOCTBOARD_SWIFT_FLAGS[@]}"
-swift test "${NOCTBOARD_SWIFT_FLAGS[@]}"
-# Real relay fixtures use Core's plaintext-testing state store, which Core
-# deliberately refuses in release builds. Run every loopback path in debug,
-# then run the release-safe unit suites under production protection rules.
-NOCTBOARD_RUN_RELAY_INTEGRATION=1 swift test "${NOCTBOARD_SWIFT_FLAGS[@]}"
+NOCTBOARD_RUN_RELAY_INTEGRATION=0 swift test "${NOCTBOARD_SWIFT_FLAGS[@]}"
+
+# Keep Core's debug-only test fixtures enabled. Optimize the loopback pass
+# because it repeatedly validates and serializes complete group histories.
+echo "Running optimized debug tests with the local relay enabled"
+NSUnbufferedIO=YES NOCTBOARD_RUN_RELAY_INTEGRATION=1 \
+  swift test "${NOCTBOARD_SWIFT_FLAGS[@]}" -Xswiftc -O
+
+echo "Running release unit tests"
 NOCTBOARD_RUN_RELAY_INTEGRATION=0 swift test "${NOCTBOARD_SWIFT_FLAGS[@]}" -c release
+echo "Running the release demo"
 swift run "${NOCTBOARD_SWIFT_FLAGS[@]}" -c release NoctBoardDemo
 git diff --check
