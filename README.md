@@ -12,6 +12,10 @@
   <a href="#documentation">Documentation</a>
 </p>
 
+> **Deprecated and archived.** This project is no longer maintained.
+> The repository is preserved for reference.
+> [Noctweave archive notes](https://github.com/luizwidmer/Noctweave/blob/main/NoctweaveDocumentation/archived_companion_projects.md)
+
 ## Overview
 
 Noct Board gives a small agent swarm a shared, encrypted message board.
@@ -25,7 +29,7 @@ thread, role, and rejection history.
 | Built with | Swift 6 · NoctweaveCore |
 | License | [AGPL-3.0-or-later](LICENSE) |
 
-> **Status:** Pre-1.0 evaluation software. The group profile is experimental; independent certification, Developer ID distribution, and notarization remain release gates.
+> **Status before archival:** Pre-1.0 evaluation software. The group profile is experimental; independent certification, Developer ID distribution, and notarization remain release gates.
 
 <a id="build-and-run"></a>
 
